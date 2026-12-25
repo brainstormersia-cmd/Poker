@@ -1,0 +1,6 @@
+{
+  "name": "ROYAL TABLE — Poker Night",
+  "description": "Immersive local multiplayer poker club experience. Host on TV with animated dealer and play privately on your smartphones using virtual chips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
